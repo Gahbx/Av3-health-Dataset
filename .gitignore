@@ -1,0 +1,16 @@
+# Arquivos internos de ambiente / assistente / rascunhos locais
+.agents/
+.markdown-collab/
+.mcp.json
+AGENTS.md
+Guia_Falas_Apresentacao_AV3.md
+referencia design/
+
+# Checkpoints Jupyter, Python e arquivos temporários do Office
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+~$*
+*.tmp
+.DS_Store
+Thumbs.db
