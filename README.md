@@ -26,6 +26,6 @@ Avaliação comparativa entre o algoritmo baseline **KNN (*K-Nearest Neighbors*)
 | :--- | :--- |
 | `av3.ipynb` | Notebook Jupyter completo com EDA, validação cruzada (5-Fold), estudo dos Falsos Negativos e experimento do Cenário B |
 | `df.xlsx` | Dataset balanceado *Heart Disease Health Indicators* (BRFSS 2015 — `47.434 × 22`) |
-| `Apresentacao_AV3_Gabriel_Lucas.pptx` | Apresentação executiva dos métodos, resultados e conclusões da equipe |
+| `AV3_Gabriel_Lucas .pptx` | Apresentação executiva dos métodos, resultados e conclusões da equipe |
 | `[Introducao IA] Trabalho Final.pdf` | Documento orientador oficial do Trabalho Final (AV3) |
 | `Dicionário de Dados – Heart Disease Health Indicators (BRFSS 2015).pdf` | Dicionário oficial das 22 variáveis e escalas codificadas |
